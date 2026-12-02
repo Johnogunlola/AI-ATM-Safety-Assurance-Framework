@@ -443,10 +443,6 @@ Durations are deliberately omitted because access, approvals and partnerships ar
 
 ## Repository Structure
 
-> Suggested layout, based on the saved-evidence list in the manuscript's Appendix A. Adjust to match your repository.
-
-```
-<repo-name>/
 ├── data/
 │   └── synthetic/          # encounters.csv, synthetic_commands.csv, uspace_seeds.csv
 ├── results/
