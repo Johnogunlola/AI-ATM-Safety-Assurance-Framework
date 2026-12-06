@@ -12,7 +12,7 @@ Assurance-centred framework and synthetic demonstrations for AI in air traffic m
 > An assurance-centred research framework for AI in air traffic management (ATM). It links four technical modules (multi-agent conflict resolution, context-aware speech-to-intent, neural approximation of collision-avoidance tables, and graph-based U-space capacity prediction) to one safety-case structure, and tests the ideas with five seeded, fully synthetic demonstrations.
 
 > ## ⚠️ Research integrity notice
-> **Every number in this repository comes from seeded toy simulations, not from real aviation data.** They are not measurements from BlueSky, operational aircraft tracks, ATCO2 radio recordings, a genuine ACAS Xu reference table, certified systems or air traffic controllers. They show feasibility and expose trade-offs. They do **not** establish the research questions, aviation safety, or readiness for certification or operational use. No trained MARL agent, real ASR/NLU system, formal solver or human-participant study has been run. See [Evidence status](#evidence-status).
+> **Every number in this repository comes from simulations, not from real aviation data.** They are not measurements from BlueSky, operational aircraft tracks, ATCO2 radio recordings, a genuine ACAS Xu reference table, certified systems or air traffic controllers. They show feasibility and expose trade-offs. They do **not** establish the research questions, aviation safety, or readiness for certification or operational use. No trained MARL agent, real ASR/NLU system, formal solver or human-participant study has been run. See [Evidence status](#evidence-status).
 
 ---
 
