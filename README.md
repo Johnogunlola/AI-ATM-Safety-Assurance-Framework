@@ -497,7 +497,7 @@ This is an unpublished research manuscript. If you use it, please cite it as:
   title  = {{Paradigms of Artificial Intelligence in Air Traffic Management: Architectural Innovations, Regulatory Frameworks, and Algorithmic Safety Assurance}},
   note   = {Research manuscript, Chapters 1--5. Synthetic demonstrations; no operational validation},
   year   = {2026},
-  url    = {https://github.com/<your-username>/<repo-name>}
+  url    = {https://github.com/<johnogunlola>/<AI-ATM-Safety-Assurance-Framework>}
 }
 ```
 
