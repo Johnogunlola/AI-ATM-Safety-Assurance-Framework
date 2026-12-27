@@ -442,7 +442,7 @@ Durations are deliberately omitted because access, approvals and partnerships ar
 ---
 
 ## Repository Structure
-
+```text
 ├── data/
 │   └── synthetic/          # encounters.csv, synthetic_commands.csv, uspace_seeds.csv
 ├── results/
